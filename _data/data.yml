@@ -4,7 +4,7 @@ sidebar:
   education: True
 
   name: Dhvanil Gheewala
-  tagline: Interested in Theoretical CS
+  tagline: Formal Verification, Game Theory & Programming Languages
   avatar: profile.png
 
   email: dhvanil.iitb@gmail.com
@@ -31,69 +31,111 @@ sidebar:
 career-profile:
   title: About
   summary: |
-    Hello, I am Dhvanil, a UG 4th year at IIT Bombay in the CSE department. I am highly interested in research in Formal Verification, Game Theory and Programming Languages and enjoy reading research papers in these fields. I am currently working with [Prof. Supratik Chakraborty](https://www.cse.iitb.ac.in/~supratik/) and [Prof S. Akshay](https://www.cse.iitb.ac.in/~akshayss/) on Skolem Synthesis and [Prof. Swaprava Nath](https://www.cse.iitb.ac.in/~swaprava/) on Intermediary Network Auctions.
+    Hello, I am Dhvanil. I graduated from IIT Bombay in June 2026 with honors in Computer Science and Engineering, and I now work as an ML Engineer at Sprinklr, where I build voice bots and language-identification systems on top of Whisper. Formal Verification, Game Theory, and Programming Languages are the areas I keep coming back to — I read papers in these fields for fun, not just when a project needs it.
+
+    Through my undergrad I worked with [Prof. Supratik Chakraborty](https://www.cse.iitb.ac.in/~supratik/) and [Prof S. Akshay](https://www.cse.iitb.ac.in/~akshayss/) on the link between QBF proofs and winning-strategy extraction, and with [Prof. Swaprava Nath](https://www.cse.iitb.ac.in/~swaprava/) on revenue-maximising mechanisms for intermediary network auctions. The QBF work became my bachelor's thesis, and a paper on it (with Prof. Akshay, Prof. Chakraborty, and A. Choudhury) is headed toward STACS 2027.
 
     You can [download my resume/CV here](https://github.com/Dhvanil-CSE/personal-site/raw/master/resume.pdf).
 
-    I am always eager to learn and expand my knowledge in the fields of Computer Science, and learn new perspectives by collaborating with others. I want to get better at presenting my work and ideas. I am a huge hodophile! and large fan of mystery/thriller and rich character driven stories whether it’s in a book, a movie, or a game. A windy day with good music? That’s my bliss. I believe the work done today by us will shape the future.
+    I want to get better at presenting my own work and ideas — that's still a work in progress. I'm a huge hodophile, and a sucker for mystery and thriller stories, whether it's a book, a movie, or a game. A windy day with good music is close to perfect. Last year I made a short animated film, mostly to find out if I could.
+
+    I believe the work done today by us will shape the future.
 
     For Those Who Come After!
 
 education:
   title: Education
   info:
-    - degree: Pursuing BTech in Computer Science and Engineering
+    - degree: BTech with Honors in Computer Science and Engineering
       university: IIT Bombay
-      time: 2022 - Present
+      time: 2022 - 2026
       details: |
-        I am pursuing BTech with honors in Computer Science and Engineering. I have completed courses like Linear Algebra, Discrete Structures, Data Structures and Algorithms,
-        Digital Logic Design, Computer Architecture, Cryptography, AI/ML, Operating Systems, Automata Theory, and Formal Methods.
+        Graduated with a GPA of 8.84/10. Coursework included Logic and Automata Theory, Formal Methods in ML, Automated Reasoning, Game Theory, Program Analysis, Compilers, Code Optimisation in OOLs, Programming Paradigms, Discrete Structures, and Optimisation.
+
+honors:
+  title: Honors and Achievements
+  info:
+    - award: All India Rank 335, JEE Advanced
+      time: 2022
+      details: Out of roughly 160,000 candidates.
+    - award: All India Rank 659, JEE Mains
+      time: 2022
+      details: 100 percentile in Maths, out of about 1 million candidates.
+    - award: KVPY Scholarship
+      time: 2020 - 2021
+      details: Kishore Vaigyanik Protsahan Yojana fellowship from the Government of India — All India Rank 342 (SA stream) and 606 (SX stream).
+    - award: PRMO 2019
+      time: 2019
+      details: Qualified from Gujarat, Daman, Diu, Dadra & Nagar Haveli, and advanced to HBCSE's RMO.
 
 experiences:
   title: Experiences
   info:
-    - role: Product Engineer Intern – Optimising Whisper for Low Resource Languages 
+    - role: ML Engineer I
+      time: Aug 2026 - Present
+      company: Sprinklr, Gurugram
+      details: |
+          - Fine-tune and benchmark language identification models against client requirements, then integrate them into in-house services while balancing latency, cost, and accuracy
+          - Designing an ASR transcription method using Jacobi decoding and autoregressive loss, aimed at Whisper Turbo
+
+    - role: Product Engineer Intern – Optimising Whisper for Low Resource Languages
       time: Summer 2025
       company: Sprinklr, Gurugram
       details: |
-          - Fine-tuned and distilled Whisper models for low-resource ASR using high-resource     counterparts, pseudolabeling, and subsampling; evaluated against zero-shots while experimenting with encoder freezing and WER thresholds
-          - Improved Whisper's transcription accuracy by integrating n-gram KenLM and StableLM (StabilityAI) to rescore top-k beam outputs, and enhanced the model by incorporating secondary labels as prompts to guide decoding
+          - Fine-tuned and distilled Whisper models for low-resource ASR using high-resource counterparts, pseudolabeling, and subsampling; benchmarked against zero-shot baselines while experimenting with encoder freezing and WER thresholds
+          - Improved transcription accuracy by 9% over the existing in-house model by rescoring top-k beam outputs with n-gram KenLM and StableLM, and by using secondary labels as decoding prompts — the internship turned into a full-time offer
 
-    - role: QBF Proof Systems and Skolem Synthesis
-      time: Jan 2025 – May 2025
+    - role: QBF Proof Systems and Winning Strategy Extraction
+      time: Jan 2025 - Present
       company: IIT Bombay
       details: |
-        - Studied foundational QBF proof systems: Q-Resolution, LD-Q-Res, ∀Exp-Res, AReQS, QRAT and their soundness properties
-        - Investigated DAG-based Skolem function extraction and explored methods to extract functions from LD-Q-Res proofs without converting to Q-Res
+        - Introduced a proof-based strategy set (PBS) for QU-Res refutations of unsatisfiable QBFs, built on conditions called implication obligations extracted from the reduction steps, and showed that the strategies extracted by Balabanov and Jiang's algorithm form a subset of PBS
+        - Proved that PBS forms a lattice and gave a succinct representation of the strategy space using its maximum and minimum boundary strategies, computable in time cubic in the size of the proof DAG
+        - This became my bachelor's thesis; a paper on the results is targeting submission to STACS 2027 in October 2026
 
     - role: Revenue Maximising in Intermediary Network Auctions
-      time: Jan 2025 – May 2025
+      time: Jan 2025 - Dec 2025
       company: IIT Bombay
       details: |
-        - Modeled the problem using graphs and Bayesian settings, specifying type distributions and valuation functions
-        - Designed mechanisms for line and star graphs using Myerson’s optimal auction theory
-        - Proved hardness of general auction design in tree networks by reducing from UDMO
+        - Modeled the problem as a weighted, unidirectional graph with agents and sellers as vertices, with Bayesian type distributions and valuation models for buyers and intermediaries
+        - Designed allocation and payment rules for line and star topologies using Myerson's optimal auction theory, and showed that extending to general trees is at least as hard as the Unit-Demand Multiple-Object auction problem
+        - Built a revenue-maximizing mechanism using a component-wise Groves mechanism for the efficient case, plus non-efficient pricing mechanisms with bounded approximation ratios — a 5.33-approximation under non-i.i.d. uniform priors and 4 under i.i.d. priors
+
     - role: Lead Developer in Automata Tutor v3
       time: Summer 2024
       company: Masaryk University
       details: |
-        Pursued this role under the esteemed guidance of Prof. Jan Křetínský and contributed to the development of Automata Tutor as follows:
-          - Dockerised the backend and frontend of both the current and upcoming versions of Automata Tutor for seamless deployment across different operating systems and environments
-          - Implemented an automated system for generating various problem types to assist instructors in assignment creation and enable independent practice for students
-          - Developed a system to compute grammar derivations and verify the correctness of user-provided answers
-          - Created a feedback mechanism using backend functions and stored relevant user data in a structured database to enhance learning analytics and future assistance
+        Worked under Prof. Jan Křetínský on the next version of Automata Tutor:
+          - Dockerised the backend and frontend of both the current and upcoming versions for deployment across different operating systems and environments
+          - Built an automated system for generating problem types, to help instructors create assignments and let students practice independently
+          - Built a system to compute grammar derivations and check user-submitted answers for correctness
+          - Added a feedback mechanism and a structured database for user data to support learning analytics
 
     - role: Workflow Optimization for BharatGen
       time: Sept 2024
       company: IIT Bombay
       details: |
         - Built a script using YouTube Data API v3 to extract copyright-free videos based on metadata
-        - Developed a workflow automation pipeline using Google Sheets, Drive, and Gmail for efficient annotation management
+        - Set up a workflow automation pipeline using Google Sheets, Drive, and Gmail for annotation management
         - Designed a Gradio + Ngrok interface to collect diverse audio samples from the public
+
+publications:
+  title: Publications
+  info:
+    - authors: S. Akshay, S. Chakraborty, A. Choudhury, D. Gheewala
+      title: Succinct Representations of Winning Strategy Spaces from QBF Proofs
+      venue: Targeting submission to STACS 2027 in October 2026
 
 pors:
   title: Positions of Responsibility
   info:
+    - role: Teaching Assistant, CS 228M – Logic for Computer Science
+      time: Spring 2026
+      company: IIT Bombay
+      details: |
+            - Wrote problem sets and ran biweekly tutorials for the undergraduate class
+            - Helped grade exams under the course faculty, reviewing answer scripts and assigning marks
+
     - role: Events Coordinator
       time: Dec 2023
       company: Techfest, IIT Bombay
@@ -119,28 +161,31 @@ pors:
 projects:
   title: Projects
   intro: >
-    I have undertaken and completed the following projects, each reflecting my skills and dedication to my work.
+    A running list of things I've built, in courses and on my own.
   assignments:
     - title: Robust Non-Probabilistic Shield for Environmental Uncertainty
-      tagline: Developed a safety-aware reinforcement learning shield to maintain safe actions under uncertainty using theoretical guarantees and real-time perception loss simulation.
+      tagline: Built a pre-emptive, non-probabilistic safety shield for RL under partial observability, guaranteeing safe actions for up to k oblivious steps or terminating training, plus a Perception Loss Simulator to stress-test it.
 
-    - title: Simulation of a P2P Cryptocurrency Network
-      tagline: Built a discrete-event blockchain simulator with PoW consensus, selfish mining, eclipse attack mitigation, and block validation using tree-based recovery.
+    - title: Static Analysis on JVM Bytecode
+      tagline: Implemented flow- and field-sensitive points-to analysis and escape analysis in Soot over Jimple IR, then devirtualised monomorphic call sites by rewriting single-target virtual calls as direct invocations.
+
+    - title: Simulation of a P2P Cryptocurrency Network and Smart Contracts
+      tagline: Built a discrete-event blockchain simulator — transaction generation, mining, propagation delay, fork resolution — then simulated and mitigated selfish mining and eclipse attacks with priority-based message handling and peer blacklisting. Also built a working DEX in Solidity with constant-product AMM logic and LP tokens.
 
     - title: Compiler for Simple C-like Language
-      tagline: Designed a full compiler for a C-like language using lex/yacc, generating ASTs, TAC, RTL, and MIPS assembly with recursion and control flow support.
+      tagline: Built a compiler for a growing subset of C — conditionals, control flow, recursion — generating ASTs, three-address code, RTL, and MIPS assembly with register allocation, using lex and yacc for scanning and parsing.
 
     - title: MangoDB – An Advanced IMDB Clone
-      tagline: Created an IMDB clone with PSQL, React, and REST APIs featuring search, review, recommendations, email verification, DoS protection, and social features.
+      tagline: Built a full-stack IMDB clone with PostgreSQL, React, and REST APIs — search, recommendations, secure signup with email verification and DoS protection, review summarisation, and a weighted rating system based on genre, decade, and cast.
 
     - title: A 4-Piece Chess Relocation
       tagline: Engineered an optimization framework using Stockfish to find optimal pre-game relocations of 4 chess pieces for maximal strategic advantage.
 
     - title: xv6 Operating System
-      tagline: Enhanced xv6 by implementing file operations, multithreading, copy-on-write paging, and a user shell with round-robin scheduling.
+      tagline: Extended xv6 with on-demand paging, copy-on-write on shared pages, kernel-space threads, a custom priority scheduler, and low-level filesystem access.
 
-    - title: Sound-based Data Link Layer
-      tagline: Developed an audio link-layer protocol with multi-tone RZ encoding, CRC-k error correction, Welch denoising, and CSMA/CA-based collision handling.
+    - title: Sound-based Data Link Layer and Routing Protocols
+      tagline: Built a sound-based link layer using 4-bit tone RZ encoding, a custom CRC-k error control scheme, and Welch's method for denoising, with CSMA/CA and RTS/CTS for collision handling, then layered a distance-vector routing protocol with split-horizon on top to avoid count-to-infinity.
 
     - title: Homomorphic Encryption for k-NN on the Cloud
       tagline: Built a privacy-preserving k-NN system using homomorphic encryption, Docker-based architecture, and secure socket communication over cloud servers.
@@ -148,14 +193,8 @@ projects:
     - title: Into the RLverse
       tagline: Implemented TS, UCB, MC, TD, and DQN algorithms to solve MABs and RL tasks across OpenAI Gym and custom environments like Snake and Tic-Tac-Toe.
 
-    - title: Smart Contracts & DeFi Simulation
-      tagline: Designed a Decentralized Exchange (DEX) using Solidity with AMM logic, liquidity provisioning, arbitrage modeling, and Hardhat-based testing.
-
     - title: Algorithmic Trader
-      tagline: Developed a C++ trading simulator implementing arbitrage and median filters with custom data structures and profit evaluation across traders.
-
-    - title: Routing Protocol Implementation
-      tagline: Implemented a distance-vector routing protocol with split horizon and custom functions for segment transmission, forwarding, and periodic updates.
+      tagline: Built a market simulator with an order book and custom data structures for arbitrage and median-filter trading strategies, plus an autotrader that stays profitable in polynomial time and reports each trader's daily P&L.
 
     - title: Neural Networks and LLMs
       tagline: Fine-tuned MT5 for language ID, built Skip-gram embeddings, and developed an LSTM-based sentiment analysis system with 86% accuracy.
@@ -165,18 +204,18 @@ projects:
 
     - title: Customised Web Crawler
       tagline: Built a web crawler using BeautifulSoup and Matplotlib with support for recursion depth control and file type visualizations via bar charts.
-    
+
     - title: Disintegration Game
       tagline: Designed and analyzed a 2-player combinatorial game on a 3D graph using canonical forms, temperatures, and atomic weights to study strategic move optimization.
 
-    - title: Shor’s Algorithm
-      tagline: Reviewed Peter Shor’s quantum factoring algorithm, exploring its exponential speedup over classical methods and implications for modern cryptography.
+    - title: Shor's Algorithm
+      tagline: Reviewed Peter Shor's quantum factoring algorithm, exploring its exponential speedup over classical methods and implications for modern cryptography.
 
     - title: Zero Knowledge Proofs
-      tagline: Studied Justin Thaler’s text on Zero-Knowledge Proofs and compiled a detailed report covering ZKP fundamentals and argument systems.
+      tagline: Studied Justin Thaler's text on Zero-Knowledge Proofs and compiled a detailed report covering ZKP fundamentals and argument systems.
 
     - title: Topology
-      tagline: Explored foundational topology concepts through “Topology Without Tears,” culminating in a report on topological spaces and continuity.
+      tagline: Explored foundational topology concepts through "Topology Without Tears," culminating in a report on topological spaces and continuity.
 
     - title: Wordle Solver
       tagline: Developed a Python-based solver that reliably guesses the correct Wordle word within six attempts.
