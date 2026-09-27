@@ -31,7 +31,7 @@ sidebar:
 career-profile:
   title: About
   summary: |
-    Hello, I am Dhvanil. I graduated from IIT Bombay in June 2026 with honors in Computer Science and Engineering, and I now work as an ML Engineer at Sprinklr, where I build voice bots and language-identification systems on top of Whisper. Formal Verification, Game Theory, and Programming Languages are the areas I keep coming back to — I read papers in these fields for fun, not just when a project needs it.
+    Hello, I am Dhvanil. I graduated from IIT Bombay in June 2026 with honors in Computer Science and Engineering, and I now work as an ML Engineer at Sprinklr, where I build voice bots with automatic language-identification. Formal Verification, Game Theory, and Programming Languages are the areas I want to work in — I read papers in these fields for fun, not just when a project needs it.
 
     Through my undergrad I worked with [Prof. Supratik Chakraborty](https://www.cse.iitb.ac.in/~supratik/) and [Prof S. Akshay](https://www.cse.iitb.ac.in/~akshayss/) on the link between QBF proofs and winning-strategy extraction, and with [Prof. Swaprava Nath](https://www.cse.iitb.ac.in/~swaprava/) on revenue-maximising mechanisms for intermediary network auctions. The QBF work became my bachelor's thesis, and a paper on it (with Prof. Akshay, Prof. Chakraborty, and A. Choudhury) is headed toward STACS 2027.
 
@@ -118,13 +118,14 @@ experiences:
         - Built a script using YouTube Data API v3 to extract copyright-free videos based on metadata
         - Set up a workflow automation pipeline using Google Sheets, Drive, and Gmail for annotation management
         - Designed a Gradio + Ngrok interface to collect diverse audio samples from the public
-
+ 
 publications:
   title: Publications
-  info:
-    - authors: S. Akshay, S. Chakraborty, A. Choudhury, D. Gheewala
-      title: Succinct Representations of Winning Strategy Spaces from QBF Proofs
-      venue: Targeting submission to STACS 2027 in October 2026
+  papers:
+    - title: Succinct Representations of Winning Strategy Spaces from QBF Proofs
+      authors: S. Akshay, S. Chakraborty, A. Choudhury, D. Gheewala
+      conference: Targeting submission to STACS 2027 in October 2026
+
 
 pors:
   title: Positions of Responsibility
