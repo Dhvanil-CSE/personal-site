@@ -33,7 +33,7 @@ career-profile:
   summary: |
     Hello, I am Dhvanil. I graduated from IIT Bombay in June 2026 with honors in Computer Science and Engineering, and I now work as an ML Engineer at Sprinklr, where I build voice bots with automatic language-identification. Formal Verification, Game Theory, and Programming Languages are the areas I want to work in — I read papers in these fields for fun, not just when a project needs it.
 
-    Through my undergrad I worked with [Prof. Supratik Chakraborty](https://www.cse.iitb.ac.in/~supratik/) and [Prof S. Akshay](https://www.cse.iitb.ac.in/~akshayss/) on the link between QBF proofs and winning-strategy extraction, and with [Prof. Swaprava Nath](https://www.cse.iitb.ac.in/~swaprava/) on revenue-maximising mechanisms for intermediary network auctions. The QBF work became my bachelor's thesis, and a paper on it (with Prof. Akshay, Prof. Chakraborty, and A. Choudhury) is headed toward STACS 2027.
+    Through my undergrad I worked with [Prof. Supratik Chakraborty](https://www.cse.iitb.ac.in/~supratik/) and [Prof S. Akshay](https://www.cse.iitb.ac.in/~akshayss/) on the link between QBF proofs and winning-strategy extraction, and with [Prof. Swaprava Nath](https://www.cse.iitb.ac.in/~swaprava/) on revenue-maximising mechanisms for intermediary network auctions.
 
     You can [download my resume/CV here](https://github.com/Dhvanil-CSE/personal-site/raw/master/resume.pdf).
 
@@ -86,12 +86,12 @@ experiences:
           - Improved transcription accuracy by 9% over the existing in-house model by rescoring top-k beam outputs with n-gram KenLM and StableLM, and by using secondary labels as decoding prompts — the internship turned into a full-time offer
 
     - role: QBF Proof Systems and Winning Strategy Extraction
-      time: Jan 2025 - Present
+      time: Jan 2025 - Oct 2026
       company: IIT Bombay
       details: |
         - Introduced a proof-based strategy set (PBS) for QU-Res refutations of unsatisfiable QBFs, built on conditions called implication obligations extracted from the reduction steps, and showed that the strategies extracted by Balabanov and Jiang's algorithm form a subset of PBS
         - Proved that PBS forms a lattice and gave a succinct representation of the strategy space using its maximum and minimum boundary strategies, computable in time cubic in the size of the proof DAG
-        - This became my bachelor's thesis; a paper on the results is targeting submission to STACS 2027 in October 2026
+        - This became my bachelor's thesis; a paper on the results is accepted at STACS 2027. 
 
     - role: Revenue Maximising in Intermediary Network Auctions
       time: Jan 2025 - Dec 2025
@@ -124,7 +124,7 @@ publications:
   papers:
     - title: Succinct Representations of Winning Strategy Spaces from QBF Proofs
       authors: S. Akshay, S. Chakraborty, A. Choudhury, D. Gheewala
-      conference: Targeting submission to STACS 2027 in October 2026
+      conference: 44th International Symposium on Theoretical Aspects of Computer Science (STACS 2027)
 
 
 pors:
